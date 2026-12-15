@@ -1,10 +1,10 @@
-<h1 align="center">Hello! I'm Muhammad Rifat Fadhillah</h1>
+# Hi, I'm Muhammad Rifat Fadhillah 👋
 
-###
+I'm a **Data Quality Engineer** based in Jakarta, Indonesia, with a background in Computer Science.
 
-<p align="left">A final-year Computer Science student with a deep passion for Data Engineering. With hands-on experience in various data projects, including real-time data processing, web scraping, and ETL pipeline creation, I aim to bridge the gap between raw data and actionable insights.</p>
+I enjoy building reliable data pipelines, automating data validation, and developing tools that help teams trust their data. My experience spans data quality monitoring, ETL pipelines, and data warehouse development.
 
-###
+Outside of work, I enjoy building personal projects, exploring new technologies, and automating everyday tasks.
 
 <h6 align="left">Connect with me:</h6>
 
